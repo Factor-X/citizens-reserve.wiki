@@ -1,3 +1,5 @@
+Paste this in **.git/config**
+
 ```
 [core]
 	repositoryformatversion = 0
